@@ -1,0 +1,62 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rock_Custom.name"
+  },
+  "Icon": "Icons/ItemsGenerated/DTB_First_Rock.png",
+  "Categories": [
+    "DTBCategory.Rocks"
+  ],
+  "Set": "DTB_Custom_Rock",
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Rock_Chalk"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#d0ccc6",
+    "BlockSoundSetId": "Stone",
+    "PhysicalMaterialId": "Stone",
+    "TextureComputedColor": "#D5D0C9",
+    "Textures": [
+      {
+        "Up": "Resources/BlockTextures/texture_top_block.png",
+        "Down": "Resources/BlockTextures/texture_bottom_block.png",
+        "Sides": "Resources/BlockTextures/texture_side_block.png"
+      }
+    ]
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Chalk"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

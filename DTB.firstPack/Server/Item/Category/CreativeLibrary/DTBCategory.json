@@ -1,0 +1,32 @@
+{
+  "Icon": "Icons/ItemCategories/DTB.png",
+  "Order": 2,
+  "Children": [
+    {
+      "Id": "Tools",
+      "Name": "server.ui.itemcategory.tools",
+      "Icon": "Icons/ItemCategories/Items-Tools.png"
+    },
+    {
+      "Id": "Weapons",
+      "Name": "server.ui.itemcategory.weapons",
+      "Icon": "Icons/ItemCategories/Items-Weapons.png"
+    },
+    {
+      "Id": "Armors",
+      "Name": "server.ui.itemcategory.armors",
+      "Icon": "Icons/ItemCategories/Items-Armor.png"
+    },
+    {
+      "Id": "Ores",
+      "Name": "server.ui.itemcategory.ores",
+      "Icon": "Icons/ItemCategories/Natural-Ore.png"
+    },
+    {
+      "Id": "Rocks",
+      "Name": "server.ui.itemcategory.rocks",
+      "Icon": "Icons/ItemCategories/Blocks.png"
+    }
+  ],
+  "Name": ""
+}

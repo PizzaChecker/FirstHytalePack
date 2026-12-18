@@ -1,0 +1,16 @@
+items.Rock_Custom.name = First Custom Rock
+items.ore_red_stone.name = Red Ore - Stone
+items.red_ore.name = Red Ore
+items.red_ore.description = Can be smelted into a <item is="Ingredient_Bar_Red"/> at a <item is="Bench_Furnace"/>.
+items.Ingredient_Bar_Red.name = Red Bar
+items.Ingredient_Bar_Red.description = Description for Red bar
+
+items.Tool_Pickaxe_Red.name = Red Pickaxe
+items.Tool_Pickaxe_Red.description = A red pickaxe made from <item is="Ingredient_Bar_Red"/>
+items.Tool_Hatchet_Red.name = Red Hatchet
+items.Weapon_Axe_Red.name = Red Axe
+
+items.Armor_Red_Head.name = Red Helemet
+items.Armor_Red_Legs.name = Red Legs
+items.Armor_Red_Hands.name = Red Hands
+items.Armor_Red_Chest.name = Red Chestplate

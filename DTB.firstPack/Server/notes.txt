@@ -1,0 +1,6 @@
+Server folder handles
+-Item creation
+-Block creation
+-Translations
+-Particle creation
+-Game logic and behaviour

@@ -1,0 +1,4 @@
+common folder handles:
+-models
+-textures
+-Visual assets

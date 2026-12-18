@@ -1,0 +1,56 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.red_ore.name",
+    "Description": "server.items.red_ore.description"
+  },
+  "Categories": [
+    "DTBCategory.Ores"
+  ],
+  "SubCategory": "Ore",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Salvage_Copper",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Processing",
+        "Id": "Salvagebench"
+      }
+    ],
+    "TimeSeconds": 4
+  },
+  "Icon": "Icons/ItemsGenerated/Red_Ore.png",
+  "Model": "Resources/Ores/Red_Ore_Large.blockymodel",
+  "Texture": "Resources/Ores/Ore_Textures/Red_Ore_Texture.png",
+  "ItemLevel": 60,
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.57323,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      -3.6,
+      -16.2
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Ore"
+    ]
+  },
+  "ItemEntity": {
+    "ParticleSystemId": null
+  },
+  "MaxStack": 25,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "DropOnDeath": true,
+  "DurabilityLossOnDeath": true,
+  "Repairable": true,
+  "Quality": "Legendary"
+}

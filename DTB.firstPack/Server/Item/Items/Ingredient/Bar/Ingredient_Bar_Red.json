@@ -1,0 +1,60 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Bar_Red.name",
+    "Description": "server.items.Ingredient_Bar_Red.description"
+  },
+  "Categories": [
+    "DTBCategory.Ores"
+  ],
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Red_Ore",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Processing",
+        "Id": "Furnace"
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 10
+  },
+  "Model": "Resources/Materials/red_Ingot.blockymodel",
+  "Texture": "Resources/Materials/Ingot_Textures/red_ingot.png",
+  "Icon": "Icons/ItemsGenerated/Ingredient_Bar_Red.png",
+  "ResourceTypes": [
+    {
+      "Id": "Metal_Bars"
+    }
+  ],
+  "PlayerAnimationsId": "Item",
+  "IconProperties": {
+    "Scale": 1,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -3
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ]
+  },
+  "ItemEntity": {
+    "ParticleSystemId": null,
+    "ParticleColor": "#eb3636"
+  },
+  "ItemSoundSetId": "ISS_Items_Ingots",
+  "DropOnDeath": true,
+  "SubCategory": "Bar",
+  "ItemLevel": 60,
+  "Quality": "Legendary"
+}
