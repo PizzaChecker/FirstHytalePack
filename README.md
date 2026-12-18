@@ -40,4 +40,4 @@ All items displayed on the ground, with the ore block in the background.
 
 Pickaxe modeling
 
-<img width="1536" height="966" alt="image" src="https://github.com/user-attachments/assets/0f71bee6-9148-4597-bf8a-75bea1a14b7c" />
+<img width="1909" height="903" alt="image" src="https://github.com/user-attachments/assets/4ee95ade-c52c-4095-a0dd-3bf2f4f43cc6" />
