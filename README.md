@@ -1,14 +1,43 @@
 # First Hytale Modpack
-Hytale modpack I created as a way to learn new things, develop my skills, and expand my knowledge of JSON/Hytale's asset editor. In order to see if I wanted to dive deeper into modpack/plugin creation.
 
-This is a verry basic modpack which adds amour, some tools, an axe a red ore which can be semelted
+**Supported Hytale versions:** 0.7–0.8.3
 
-Note axe is currently in the battle axe categorie as ther is not yet a axe category in hytale early access v0.8
-Items in inventory slots, with amour on
+This modpack may not work with versions newer than 0.8.3.
+
+This is a Hytale modpack I created as a way to learn new things, develop my skills and expand my knowledge of JSON and Hytale's Asset Editor. It was also an opportunity to explore whether I wanted to dive deeper into modpack and plugin creation.
+
+## About the Modpack
+
+This is a very basic modpack that adds armour, some tools, an axe and a red ore that can be smelted.
+
+The naming conventions are nothing particularly special. Names generally include "Red", while otherwise following Hytale's own naming conventions.
+
+**Note:** The axe is currently categorised under *Battle Axes*, as there is no dedicated *Axes* category in Hytale Early Access (v0.8).
+
+All items I've created can be found under the custom **DTB** category in the Creative Menu.
+
+## Screenshots
+
+### Items in Inventory
+
+Items displayed in inventory slots, with the armour equipped.
+
 <img width="1920" height="1080" alt="Hytale2026-12-18_13-52-33" src="https://github.com/user-attachments/assets/9465ebcc-35d2-4bce-8984-3f01b375d84b" />
 
-Screen shot of amour:
+### Armour
+
+Screenshot showcasing the armour.
+
 <img width="1920" height="1080" alt="Hytale2026-12-18_13-52-40" src="https://github.com/user-attachments/assets/fc67740c-53ca-4376-8bb6-75e5fb3921ee" />
 
-Img of all times on the ground with ore with block in background:
+### Items and Ore
+
+All items displayed on the ground, with the ore block in the background.
+
 <img width="1920" height="1080" alt="Hytale2026-12-18_13-54-38" src="https://github.com/user-attachments/assets/16615324-c3bd-4b80-a08e-16d89c7a6f37" />
+
+### Blockbench
+
+Pickaxe modeling
+
+<img width="1536" height="966" alt="image" src="https://github.com/user-attachments/assets/0f71bee6-9148-4597-bf8a-75bea1a14b7c" />
